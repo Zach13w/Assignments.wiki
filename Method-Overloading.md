@@ -1,5 +1,5 @@
 # Method Overloading
-Method overloading is a feature in object-oriented programming that allows a class to have multiple methods with the same name but different parameter lists. The compiler distinguishes these methods based on the number, types, or order of their parameters. Method overloading enhances code readability and flexibility by enabling a method to handle different types or amounts of data.
+Method overloading is a feature that allows a class to have multiple methods with the same name but different parameter lists. The compiler distinguishes these methods based on the number, types, or order of their parameters. Method overloading enhances code readability and flexibility by enabling a method to handle different types or amounts of data.
 
 ```cpp
 class Calculator {
